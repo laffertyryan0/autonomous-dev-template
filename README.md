@@ -1,6 +1,6 @@
 # Autonomous Dev Template
 
-Reusable AI-led development via NanoBot, scheduled GitHub Actions and human-reviewed pull requests. The template is itself a project that agents can improve. No project-specific code or training credentials are bundled.
+Reusable AI-led development via OpenCode, scheduled GitHub Actions and human-reviewed pull requests. The template is itself a project that agents can improve. No project-specific code or training credentials are bundled.
 
 ## Bootstrap
 
@@ -13,7 +13,7 @@ Reusable AI-led development via NanoBot, scheduled GitHub Actions and human-revi
 
 - `AGENTS.md`: cross-agent operating contract; read this first.
 - `project/`: project mission, roadmap, persistent state, owner decisions and test entry point.
-- `automation/`: NanoBot launcher, export and trusted publication logic, generic tests.
+- `automation/`: OpenCode launcher, export and trusted publication logic, generic tests.
 - `.github/workflows/`: scheduled development, secret-free verification/CI, disabled paid-execution placeholder.
 - `src/`, `tests/`: domain code/tests.
 - `docs/AUTOMATION.md`: deployment and control-plane maintenance.

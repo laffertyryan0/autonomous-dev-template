@@ -1,7 +1,7 @@
 # Roadmap — template upstream
 
-- [ ] Owner deploys template, configures branch rules and externally enforced budget, verifies NanoBot shell and one complete PR cycle.
-- [ ] Add robust smoke tests for the pinned NanoBot version and hosted-runner sandbox.
+- [ ] Owner deploys template, configures branch rules and externally enforced budget, verifies OpenCode shell and one complete PR cycle.
+- [ ] Add robust smoke tests for the pinned OpenCode version and hosted-runner container.
 - [ ] Improve diagnostics and read-only ingestion of owner PR/CI feedback; avoid injection from untrusted comments.
 - [ ] Add independent budget gateway integration, provider usage reconciliation and owner-visible reporting.
 - [ ] Improve support for multiple language toolchains, dependencies and project test commands.
