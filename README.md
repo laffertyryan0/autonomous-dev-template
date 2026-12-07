@@ -4,7 +4,7 @@ Reusable AI-led development via NanoBot, scheduled GitHub Actions and human-revi
 
 ## Bootstrap
 
-1. Create a GitHub repository from these files (including `.github/`); use `main`. See `docs/AUTOMATION.md` for commands and owner settings. Keep Actions disabled or `AGENT_ENABLED=false` until configured.
+1. Create a GitHub repository from these files (including `.github/`); use `main`. See `docs/AUTOMATION.md` for commands and owner settings. Keep the Autonomous development workflow disabled in the Actions UI until configured.
 2. For a different project, fork the repo or use GitHub's template feature, then replace `project/MISSION.md`, `project/ROADMAP.md`, `project/STATE.md`, `project/DECISIONS.md`, `project/check.sh` and optionally this README. Add source/tests. Keep `AGENTS.md` generic.
 3. Run `python3 -m unittest discover -s automation/tests -v` and `bash project/check.sh`.
 4. Set branch protection, capped API credentials and repository variables as described in the runbook. Enable Actions, manually dispatch development, check the resulting PR, approve CI if needed, and merge only after review.
